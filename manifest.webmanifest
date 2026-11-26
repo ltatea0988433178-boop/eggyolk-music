@@ -1,0 +1,17 @@
+{
+  "name": "蛋黃老師的網路音樂練習",
+  "short_name": "蛋黃音樂練習",
+  "description": "音階、曲子、聽音、節奏、五線譜與譜號模擬考",
+  "lang": "zh-Hant-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff3d1",
+  "theme_color": "#ffc21a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
