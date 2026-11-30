@@ -1,5 +1,5 @@
 // 離線快取：更新網站內容時，把 VERSION 的數字加 1，學生打開後就會自動換成新版
-const VERSION = 'eggyolk-v4';
+const VERSION = 'eggyolk-v7';
 const FILES = ['./', 'index.html', 'manifest.webmanifest',
   'chiron400.woff2', 'chiron700.woff2', 'chiron900.woff2', 'noto500.woff2',
   'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
